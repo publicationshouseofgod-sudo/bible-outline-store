@@ -1,0 +1,19 @@
+BIBLE OUTLINE — ORDER FORM SETUP
+
+The updated index.html now reveals the customer form when Continue to Order is clicked. The final button is labelled Place Your Order. Submissions are saved as new rows in a private Google Sheet through Apps Script. Download that Sheet as Excel (.xlsx) using File > Download > Microsoft Excel.
+
+CONNECT THE FORM:
+1. Sign in to the Google account that should own your order records.
+2. Open https://script.google.com and create a New project.
+3. Replace the editor contents with Code.gs from this package and save.
+4. Select setup() and click Run. Approve permissions.
+5. Open the Execution log and copy the private spreadsheet URL.
+6. Choose Deploy > New deployment > Web app. Set Execute as: Me; Who has access: Anyone. Deploy and authorize.
+7. Copy the Web App URL ending in /exec.
+8. In index.html replace PASTE_YOUR_APPS_SCRIPT_WEB_APP_URL_HERE with that URL (keep quotes). Save and upload the updated HTML to your host.
+
+TEST: Submit a test order and confirm the row appears in your Google Sheet before publishing. The browser uses a no-cors request, so the page cannot read server confirmation; its success message means the request was sent, not independently verified. Check Apps Script > Executions if no row appears.
+
+PAYMENT: Book price ₹499 each; shipping extra; COD disabled. Review the order, calculate shipping, create a Razorpay Payment Link for the exact total and verify payment in Razorpay before dispatch.
+
+SECURITY: Keep the Sheet private, publish a privacy notice, restrict staff access, and add spam protection before public promotion. This is Google Sheets storage, not direct writing to a local Excel file; export to .xlsx when needed. International shipping depends on courier coverage, customs and payment account eligibility.
