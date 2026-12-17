@@ -99,7 +99,7 @@ footer{background:#101e30;color:#d7dfe8;padding:42px 0}.foot{display:flex;justif
 <footer><div class="wrap foot"><div><b>BIBLE OUTLINE</b><br><small>House of God India Publications</small></div><div><small>For orders and enquiries, contact the publisher through the contact details shared with your order confirmation.</small></div><div><small>© <span id="year"></span> House of God India Publications</small></div></div></footer>
 <script>
 // Deploy the companion Code.gs as a Google Apps Script Web App and paste its /exec URL here.
-const ORDER_CONFIG={appsScriptUrl:"PASTE_YOUR_APPS_SCRIPT_WEB_APP_URL_HERE",bookPriceINR:499};
+const ORDER_CONFIG={appsScriptUrl:"https://script.google.com/macros/s/AKfycbzyalqIWgfXlBNt91Udk2Gpz7w50jjMvV_SvWxElyZMedja5VSUyHjPV0nTtVMLEEH4/exec",bookPriceINR:499};
 document.getElementById("year").textContent=new Date().getFullYear();
 const continueBtn=document.getElementById("continueOrderBtn"),form=document.getElementById("customerOrderForm"),qty=document.getElementById("quantity"),subtotal=document.getElementById("orderSubtotal"),submitBtn=document.getElementById("placeOrderBtn"),status=document.getElementById("orderStatus");
 continueBtn.addEventListener("click",()=>{form.classList.remove("hidden");continueBtn.classList.add("hidden");form.scrollIntoView({behavior:"smooth",block:"start"});});
